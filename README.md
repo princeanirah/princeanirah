@@ -1,0 +1,32 @@
+# Prince Anirah
+
+I run Dynamics 365 Finance & Operations: environments, releases, security, integrations, and the SQL Server databases behind them.
+
+I've worked on an ERP from several sides:
+
+- **Orders coming in.** I set up and managed EDI with Home Depot, Lowe's, Tractor Supply and Do it Best, from bringing on a new trading partner to the daily flow of purchase orders, confirmations, ship notices and invoices.
+- **The database underneath.** I'm a SQL Server DBA: performance, backups, high availability and recovery.
+- **Reports going out.** I was a BI and reporting analyst in healthcare, building executive dashboards in Sisense and Power BI.
+
+So I know where an order enters, where it lives, and what the CFO sees at the end.
+
+I look at an ERP the way a DBA looks at a database. Someone has to keep it healthy, decide what changes and when, know what it costs, and make sure an update never lands on top of month-end close. That is the work I care about.
+
+### How I think an ERP should be run
+
+- **Releases follow the finance calendar.** Nothing goes in during month-end, quarter-end or year-end close unless something is broken and finance agrees.
+- **Start with the business problem.** When finance asks for a change, check whether standard setup already covers it before anyone writes code.
+- **We find a failed order before the customer does.** Every EDI error raises an alert and has a name next to it.
+- **Every license has an owner and a reason.** Review them before the renewal, while there is still time to change the number.
+- **Access has an end date.** Partners get what the job needs, and it comes off when the job is done.
+- **Vendors work to a scope, a date and a named person on our side.**
+
+### Projects
+
+| Project | The question it answers |
+|---|---|
+| [Data migration lab](https://github.com/princeanirah/d365-data-migration-lab) | How do you prove nothing got lost when you move to a new system? |
+
+Every project here is a real process that companies go through. I run each one in my own lab, with a made-up company and made-up data, so nothing comes from an employer or a client.
+
+I decide what gets built, I test it, and I stand behind it. AI tools like Claude help me draft scripts and documents. The decisions and the troubleshooting are mine.
