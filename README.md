@@ -21,6 +21,7 @@ I look at an ERP the way a DBA looks at a database. Someone has to keep it healt
 | [ERP operating plan](https://github.com/princeanirah/erp-operating-plan) | How do you keep changing an ERP without getting in the way of the people closing the books? |
 | [ERP budget and partners](https://github.com/princeanirah/erp-budget-and-partners) | What does it cost to run an ERP, and who decides on each contract before it renews? |
 | [Moving from Infor to Dynamics 365](https://github.com/princeanirah/infor-to-dynamics-365) | How do you move a company onto a new ERP without stopping the trucks? |
+| [ERP integrations](https://github.com/princeanirah/erp-integrations) | How do you find out something broke before your customer calls? |
 
 Every project here is a real process that companies go through. I work through each one on my own, with a made-up company and made-up data, so nothing comes from an employer or a client.
 
