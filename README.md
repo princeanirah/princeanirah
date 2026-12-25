@@ -1,6 +1,6 @@
 # Prince Anirah
 
-I run Dynamics 365 Finance & Operations: environments, releases, security, integrations, and the SQL Server databases behind them.
+I've run Dynamics 365 Finance & Operations for 5+ years: environments, releases, security, integrations, and the SQL Server databases behind them.
 
 I've worked on an ERP from several sides:
 
