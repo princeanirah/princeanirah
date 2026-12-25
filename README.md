@@ -6,7 +6,7 @@ I've worked on an ERP from several sides:
 
 - **Moving to a new system.** I worked on a company's move from Infor to Dynamics 365: the environments, the code going in, and the months of support after go-live.
 - **Orders coming in.** I set up and managed EDI with Home Depot, Lowe's, Tractor Supply and Do it Best, from bringing on a new trading partner to the daily flow of purchase orders, confirmations, ship notices and invoices.
-- **The database underneath.** I'm a SQL Server DBA: performance, backups, high availability and recovery.
+- **The database underneath.** I'm a SQL Server DBA: performance, backups, high availability and recovery. I've also had younger DBAs reporting to me.
 - **Reports going out.** I was a BI and reporting analyst in healthcare, building executive dashboards in Sisense and Power BI.
 
 So I know where an order enters, where it lives, and what the CFO sees at the end.
@@ -22,8 +22,18 @@ I look at an ERP the way a DBA looks at a database. Someone has to keep it healt
 | [ERP budget and partners](https://github.com/princeanirah/erp-budget-and-partners) | What does it cost to run an ERP, and who decides on each contract before it renews? |
 | [Moving from Infor to Dynamics 365](https://github.com/princeanirah/infor-to-dynamics-365) | How do you move a company onto a new ERP without stopping the trucks? |
 | [ERP integrations](https://github.com/princeanirah/erp-integrations) | How do you find out something broke before your customer calls? |
+| [ERP access and audit](https://github.com/princeanirah/erp-access-and-audit) | Who can get into the system, who said yes, and can you prove it? |
 
-Every project here is a real process that companies go through. I work through each one on my own, with a made-up company and made-up data, so nothing comes from an employer or a client.
+Every project in this list is a real process that companies go through. I work through each one on my own, with a made-up company and made-up data, so nothing comes from an employer or a client.
+
+### From my own work
+
+| Guide | The question it answers |
+|---|---|
+| [D365 service updates](https://github.com/princeanirah/d365-service-updates) | How do you take a Microsoft update without your users noticing? |
+| [Upgrading SQL Server in place](https://github.com/princeanirah/sql-server-upgrade) | How do you upgrade a database server in one night, and know you can still get back? |
+
+These two come from my own experience. No employer is named, and none of their data is in here.
 
 ### How I think an ERP should be run
 
