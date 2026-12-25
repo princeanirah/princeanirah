@@ -26,7 +26,8 @@ I look at an ERP the way a DBA looks at a database. Someone has to keep it healt
 | Project | The question it answers |
 |---|---|
 | [Data migration lab](https://github.com/princeanirah/d365-data-migration-lab) | How do you prove nothing got lost when you move to a new system? |
+| [ERP operating plan](https://github.com/princeanirah/erp-operating-plan) | How do you keep changing an ERP without getting in the way of the people closing the books? |
 
-Every project here is a real process that companies go through. I run each one in my own lab, with a made-up company and made-up data, so nothing comes from an employer or a client.
+Every project here is a real process that companies go through. I work through each one on my own, with a made-up company and made-up data, so nothing comes from an employer or a client.
 
 I decide what gets built, I test it, and I stand behind it. AI tools like Claude help me draft scripts and documents. The decisions and the troubleshooting are mine.
