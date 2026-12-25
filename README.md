@@ -4,6 +4,7 @@ I've run Dynamics 365 Finance & Operations for 5+ years: environments, releases,
 
 I've worked on an ERP from several sides:
 
+- **Moving to a new system.** I worked on a company's move from Infor to Dynamics 365: the environments, the code going in, and the months of support after go-live.
 - **Orders coming in.** I set up and managed EDI with Home Depot, Lowe's, Tractor Supply and Do it Best, from bringing on a new trading partner to the daily flow of purchase orders, confirmations, ship notices and invoices.
 - **The database underneath.** I'm a SQL Server DBA: performance, backups, high availability and recovery.
 - **Reports going out.** I was a BI and reporting analyst in healthcare, building executive dashboards in Sisense and Power BI.
@@ -11,6 +12,16 @@ I've worked on an ERP from several sides:
 So I know where an order enters, where it lives, and what the CFO sees at the end.
 
 I look at an ERP the way a DBA looks at a database. Someone has to keep it healthy, decide what changes and when, know what it costs, and make sure an update never lands on top of month-end close. That is the work I care about.
+
+### Projects
+
+| Project | The question it answers |
+|---|---|
+| [Data migration lab](https://github.com/princeanirah/d365-data-migration-lab) | How do you prove nothing got lost when you move to a new system? |
+| [ERP operating plan](https://github.com/princeanirah/erp-operating-plan) | How do you keep changing an ERP without getting in the way of the people closing the books? |
+| [ERP budget and partners](https://github.com/princeanirah/erp-budget-and-partners) | What does it cost to run an ERP, and who decides on each contract before it renews? |
+
+Every project here is a real process that companies go through. I work through each one on my own, with a made-up company and made-up data, so nothing comes from an employer or a client.
 
 ### How I think an ERP should be run
 
@@ -20,14 +31,5 @@ I look at an ERP the way a DBA looks at a database. Someone has to keep it healt
 - **Every license has an owner and a reason.** Review them before the renewal, while there is still time to change the number.
 - **Access has an end date.** Partners get what the job needs, and it comes off when the job is done.
 - **Vendors work to a scope, a date and a named person on our side.**
-
-### Projects
-
-| Project | The question it answers |
-|---|---|
-| [Data migration lab](https://github.com/princeanirah/d365-data-migration-lab) | How do you prove nothing got lost when you move to a new system? |
-| [ERP operating plan](https://github.com/princeanirah/erp-operating-plan) | How do you keep changing an ERP without getting in the way of the people closing the books? |
-
-Every project here is a real process that companies go through. I work through each one on my own, with a made-up company and made-up data, so nothing comes from an employer or a client.
 
 I decide what gets built, I test it, and I stand behind it. AI tools like Claude help me draft scripts and documents. The decisions and the troubleshooting are mine.
