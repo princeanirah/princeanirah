@@ -23,6 +23,7 @@ I look at an ERP the way a DBA looks at a database. Someone has to keep it healt
 | [Moving from Infor to Dynamics 365](https://github.com/princeanirah/infor-to-dynamics-365) | How do you move a company onto a new ERP without stopping the trucks? |
 | [ERP integrations](https://github.com/princeanirah/erp-integrations) | How do you find out something broke before your customer calls? |
 | [ERP access and audit](https://github.com/princeanirah/erp-access-and-audit) | Who can get into the system, who said yes, and can you prove it? |
+| [TFVC to Git](https://github.com/princeanirah/tfvc-to-git) | How do you move your ERP's code to a new home without losing a change? |
 
 Every project in this list is a real process that companies go through. I work through each one on my own, with a made-up company and made-up data, so nothing comes from an employer or a client.
 
